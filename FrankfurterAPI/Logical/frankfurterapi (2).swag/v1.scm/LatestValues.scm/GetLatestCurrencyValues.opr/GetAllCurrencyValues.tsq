@@ -1,0 +1,543 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<editableResource createdTimestamp="1755636387420"
+    createdUser="STUART.WALKER" id="-1a6098e9:198c40e1756:-7d08"
+    references="-1a6098e9:198c40e1756:-7e77:-2069928095:408339756,-1a6098e9:198c40e1756:-7e77:992674227:-1551637993,-1a6098e9:198c40e1756:-7e77:992674227:-332410441"
+    type="test_resource" updatedTimestamp="1755636450271"
+    updatedUser="STUART.WALKER" version="1.1">
+    <loggingConfiguration debug="false" resultWriterLoggingLevel="FULL" writeStubEventsToDB="false"/>
+    <resourceConfig description="" name="">
+        <testTree>
+            <editableResource id="-1a6098e9:198c40e1756:-7d06"
+                references="-1a6098e9:198c40e1756:-7e77:-2069928095:408339756,-1a6098e9:198c40e1756:-7e77:992674227:-332410441"
+                selfDescribing="Publish a message and wait for a response to be received.  This can then be validated accordingly."
+                type="send_request_action" version="1.1">
+                <loggingConfiguration debug="false"
+                    resultWriterLoggingLevel="FULL" writeStubEventsToDB="false"/>
+                <resourceConfig description="" formatter="HTTP_Message"
+                    name="&quot;Text&quot; on resource &quot;/v1/latest?base={base}&amp;symbols={symbols}&quot; using schema &quot;Text&quot; via &quot;HTTPS&quot;" transport="-1a6098e9:198c40e1756:-7e77:-2069928095:408339756">
+                    <headerMessage meTy="Message" type="12" version="1.2">
+                        <fieldActionGroup>
+                            <fieldAction enabled="false" type="1">
+                                <fieldAction anyOrder="false"
+                                    enabled="false" ignoreExtra="false"
+                                    ignoreNonPresent="false" type="100"/>
+                            </fieldAction>
+                        </fieldActionGroup>
+                        <_c meTy="String" name="MessageType" type="7"
+                            value="http.text.message.type" version="1.2">
+                            <fieldActionGroup>
+                                <fieldAction type="0">
+                                    <fieldAction
+                                    exp="http.text.message.type" type="0"/>
+                                </fieldAction>
+                            </fieldActionGroup>
+                        </_c>
+                        <_c meTy="String" name="Method" type="7"
+                            value="GET" version="1.2">
+                            <fieldActionGroup>
+                                <fieldAction type="0">
+                                    <fieldAction exp="GET" type="0"/>
+                                </fieldAction>
+                            </fieldActionGroup>
+                        </_c>
+                        <_c meTy="String" name="URL" type="7" value="" version="1.2">
+                            <fieldActionGroup>
+                                <fieldAction type="0">
+                                    <fieldAction
+                                    exp="/v1/latest?base={base}&amp;symbols={symbols}" type="0"/>
+                                </fieldAction>
+                            </fieldActionGroup>
+                        </_c>
+                        <_c meTy="Message" name="httpDetails" type="12" version="1.2">
+                            <fieldActionGroup>
+                                <fieldAction enabled="false" type="1">
+                                    <fieldAction anyOrder="false"
+                                    enabled="false"
+                                    ignoreExtra="false"
+                                    ignoreNonPresent="false" type="100"/>
+                                </fieldAction>
+                            </fieldActionGroup>
+                            <_c meTy="String" name="Version" type="7"
+                                value="" version="1.2">
+                                <fieldActionGroup>
+                                    <fieldAction type="0">
+                                    <fieldAction type="0"/>
+                                    </fieldAction>
+                                </fieldActionGroup>
+                            </_c>
+                            <_c meTy="Message" name="httpHeaders"
+                                type="12" version="1.2">
+                                <fieldActionGroup>
+                                    <fieldAction enabled="false" type="1">
+                                    <fieldAction anyOrder="false"
+                                    enabled="false"
+                                    ignoreExtra="false"
+                                    ignoreNonPresent="false" type="100"/>
+                                    </fieldAction>
+                                </fieldActionGroup>
+                            </_c>
+                            <_c meTy="Boolean" name="followRedirects"
+                                type="8" value="true" version="1.2">
+                                <fieldActionGroup>
+                                    <fieldAction type="0">
+                                    <fieldAction exp="true" type="0"/>
+                                    </fieldAction>
+                                </fieldActionGroup>
+                            </_c>
+                        </_c>
+                    </headerMessage>
+                    <bodyMessage assocdefid="Text" name="Text"
+                        sch="Text" type="12" version="1.2">
+                        <fieldActionGroup>
+                            <fieldAction enabled="false" type="1">
+                                <fieldAction anyOrder="false"
+                                    enabled="false" ignoreExtra="false"
+                                    ignoreNonPresent="false" type="100"/>
+                            </fieldAction>
+                        </fieldActionGroup>
+                        <_c coreTypeInt="7" coreTypeName="String"
+                            name="text"
+                            nodeFormatter="rest_nodeformatter"
+                            sch="Text" type="12" version="1.2">
+                            <fieldExpander
+                                fieldExpanderID="rest_fieldexpander"
+                                fieldSchema="-1a6098e9:198c40e1756:-7e77:992674227:-332410441" fieldSchemaRoot="GET /v1/latest"/>
+                            <fieldActionGroup>
+                                <fieldAction type="0">
+                                    <fieldAction type="4"/>
+                                </fieldAction>
+                                <fieldAction enabled="false" type="1">
+                                    <fieldAction enabled="false" type="7"/>
+                                </fieldAction>
+                            </fieldActionGroup>
+                            <_c assocdefid="GET /v1/latest"
+                                name="GET /v1/latest"
+                                sch="-1a6098e9:198c40e1756:-7e77:992674227:-332410441"
+                                type="12" version="1.2">
+                                <fieldActionGroup>
+                                    <fieldAction enabled="false" type="1">
+                                    <fieldAction anyOrder="false"
+                                    enabled="false"
+                                    ignoreExtra="false"
+                                    ignoreNonPresent="false" type="100"/>
+                                    </fieldAction>
+                                </fieldActionGroup>
+                                <_c name="body" optional="true"
+                                    sch="-1a6098e9:198c40e1756:-7e77:992674227:-332410441"
+                                    type="12" version="1.2">
+                                    <fieldActionGroup>
+                                    <fieldAction enabled="false" type="1">
+                                    <fieldAction
+                                    anyOrder="false"
+                                    enabled="false"
+                                    ignoreExtra="false"
+                                    ignoreNonPresent="false" type="100"/>
+                                    </fieldAction>
+                                    </fieldActionGroup>
+                                    <_c name="text"
+                                    sch="-1a6098e9:198c40e1756:-7e77:992674227:-332410441"
+                                    type="7" version="1.2">
+                                    <fieldActionGroup>
+                                    <fieldAction type="0">
+                                    <fieldAction type="0"/>
+                                    </fieldAction>
+                                    </fieldActionGroup>
+                                    </_c>
+                                </_c>
+                            </_c>
+                        </_c>
+                    </bodyMessage>
+                </resourceConfig>
+            </editableResource>
+            <editableResource id="-1a6098e9:198c40e1756:-7d02"
+                references="-1a6098e9:198c40e1756:-7e77:-2069928095:408339756,-1a6098e9:198c40e1756:-7e77:992674227:-1551637993"
+                selfDescribing="Receive and validate a response to the request you have sent."
+                type="receive_reply_action" version="1.1">
+                <loggingConfiguration debug="false"
+                    resultWriterLoggingLevel="FULL" writeStubEventsToDB="false"/>
+                <resourceConfig description="" formatter="HTTP_Message"
+                    name="&quot;Text&quot; using schema &quot;Text&quot;"
+                    sendRequestID="-1a6098e9:198c40e1756:-7d06" transport="-1a6098e9:198c40e1756:-7e77:-2069928095:408339756">
+                    <headerMessage meTy="Message" name="" type="12" version="1.2">
+                        <fieldActionGroup>
+                            <fieldAction enabled="false" type="1">
+                                <fieldAction anyOrder="false"
+                                    enabled="false" ignoreExtra="false"
+                                    ignoreNonPresent="false" type="100"/>
+                            </fieldAction>
+                        </fieldActionGroup>
+                        <_c meTy="String" name="StatusCode" type="7"
+                            value="200" version="1.2">
+                            <fieldActionGroup>
+                                <fieldAction enabled="false" type="1">
+                                    <fieldAction enabled="false"
+                                    exp="200" type="0"/>
+                                </fieldAction>
+                            </fieldActionGroup>
+                        </_c>
+                        <_c meTy="String" name="ReasonPhrase" type="7"
+                            value="OK" version="1.2">
+                            <fieldActionGroup>
+                                <fieldAction enabled="false" type="1">
+                                    <fieldAction enabled="false"
+                                    exp="OK" type="0"/>
+                                </fieldAction>
+                            </fieldActionGroup>
+                        </_c>
+                        <_c meTy="Message" name="httpDetails" type="12" version="1.2">
+                            <fieldActionGroup>
+                                <fieldAction enabled="false" type="1">
+                                    <fieldAction anyOrder="false"
+                                    enabled="false"
+                                    ignoreExtra="false"
+                                    ignoreNonPresent="false" type="100"/>
+                                </fieldAction>
+                            </fieldActionGroup>
+                            <_c meTy="String" name="Version" type="7"
+                                value="HTTP/1.1" version="1.2">
+                                <fieldActionGroup>
+                                    <fieldAction enabled="false" type="1">
+                                    <fieldAction enabled="false"
+                                    exp="HTTP/1.1" type="0"/>
+                                    </fieldAction>
+                                </fieldActionGroup>
+                            </_c>
+                            <_c meTy="Message" name="httpHeaders"
+                                type="12" version="1.2">
+                                <fieldActionGroup>
+                                    <fieldAction enabled="false" type="1">
+                                    <fieldAction anyOrder="false"
+                                    enabled="false"
+                                    ignoreExtra="false"
+                                    ignoreNonPresent="false" type="100"/>
+                                    </fieldAction>
+                                </fieldActionGroup>
+                                <_c meTy="String" name="Date" type="7"
+                                    value="Tue, 19 Aug 2025 20:47:23 GMT" version="1.2">
+                                    <fieldActionGroup>
+                                    <fieldAction enabled="false" type="1">
+                                    <fieldAction enabled="false"
+                                    exp="Tue, 19 Aug 2025 20:47:23 GMT" type="0"/>
+                                    </fieldAction>
+                                    </fieldActionGroup>
+                                </_c>
+                                <_c meTy="String" name="Content-Type"
+                                    type="7"
+                                    value="application/json; charset=utf-8" version="1.2">
+                                    <fieldActionGroup>
+                                    <fieldAction enabled="false" type="1">
+                                    <fieldAction enabled="false"
+                                    exp="application/json; charset=utf-8" type="0"/>
+                                    </fieldAction>
+                                    </fieldActionGroup>
+                                </_c>
+                                <_c meTy="String"
+                                    name="Transfer-Encoding" type="7"
+                                    value="chunked" version="1.2">
+                                    <fieldActionGroup>
+                                    <fieldAction enabled="false" type="1">
+                                    <fieldAction enabled="false"
+                                    exp="chunked" type="0"/>
+                                    </fieldAction>
+                                    </fieldActionGroup>
+                                </_c>
+                                <_c meTy="String" name="Connection"
+                                    type="7" value="keep-alive" version="1.2">
+                                    <fieldActionGroup>
+                                    <fieldAction enabled="false" type="1">
+                                    <fieldAction enabled="false"
+                                    exp="keep-alive" type="0"/>
+                                    </fieldAction>
+                                    </fieldActionGroup>
+                                </_c>
+                                <_c meTy="String" name="Nel" type="7"
+                                    value="{&quot;report_to&quot;:&quot;cf-nel&quot;,&quot;success_fraction&quot;:0.0,&quot;max_age&quot;:604800}" version="1.2">
+                                    <fieldActionGroup>
+                                    <fieldAction enabled="false" type="1">
+                                    <fieldAction enabled="false"
+                                    exp="{&quot;report_to&quot;:&quot;cf-nel&quot;,&quot;success_fraction&quot;:0.0,&quot;max_age&quot;:604800}" type="0"/>
+                                    </fieldAction>
+                                    </fieldActionGroup>
+                                </_c>
+                                <_c meTy="String" name="Cache-Control"
+                                    type="7" value="public, max-age=900" version="1.2">
+                                    <fieldActionGroup>
+                                    <fieldAction enabled="false" type="1">
+                                    <fieldAction enabled="false"
+                                    exp="public, max-age=900" type="0"/>
+                                    </fieldAction>
+                                    </fieldActionGroup>
+                                </_c>
+                                <_c meTy="String" name="Report-To"
+                                    type="7"
+                                    value="{&quot;group&quot;:&quot;cf-nel&quot;,&quot;max_age&quot;:604800,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://a.nel.cloudflare.com/report/v4?s=fIEjUytos%2BwKdxwgKwTjwiHSZ2ubsYni9iHzF7K%2FNuBa9EmXc6qNzkDtCKykMZuA%2BDNs4CWd8uF3dCFBJl%2FyVjev401vxYfyL2trOpUd4EJXsbs%3D&quot;}]}" version="1.2">
+                                    <fieldActionGroup>
+                                    <fieldAction enabled="false" type="1">
+                                    <fieldAction enabled="false"
+                                    exp="{&quot;group&quot;:&quot;cf-nel&quot;,&quot;max_age&quot;:604800,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://a.nel.cloudflare.com/report/v4?s=fIEjUytos%2BwKdxwgKwTjwiHSZ2ubsYni9iHzF7K%2FNuBa9EmXc6qNzkDtCKykMZuA%2BDNs4CWd8uF3dCFBJl%2FyVjev401vxYfyL2trOpUd4EJXsbs%3D&quot;}]}" type="0"/>
+                                    </fieldAction>
+                                    </fieldActionGroup>
+                                </_c>
+                                <_c meTy="String" name="Vary" type="7"
+                                    value="Origin, accept-encoding" version="1.2">
+                                    <fieldActionGroup>
+                                    <fieldAction enabled="false" type="1">
+                                    <fieldAction enabled="false"
+                                    exp="Origin, accept-encoding" type="0"/>
+                                    </fieldAction>
+                                    </fieldActionGroup>
+                                </_c>
+                                <_c meTy="String" name="Age" type="7"
+                                    value="610" version="1.2">
+                                    <fieldActionGroup>
+                                    <fieldAction enabled="false" type="1">
+                                    <fieldAction enabled="false"
+                                    exp="610" type="0"/>
+                                    </fieldAction>
+                                    </fieldActionGroup>
+                                </_c>
+                                <_c meTy="String" name="Cf-Cache-Status"
+                                    type="7" value="HIT" version="1.2">
+                                    <fieldActionGroup>
+                                    <fieldAction enabled="false" type="1">
+                                    <fieldAction enabled="false"
+                                    exp="HIT" type="0"/>
+                                    </fieldAction>
+                                    </fieldActionGroup>
+                                </_c>
+                                <_c meTy="String" name="Etag" type="7"
+                                    value="W/&quot;d27d82a0317cd9a0b00469de9d0dc7df&quot;" version="1.2">
+                                    <fieldActionGroup>
+                                    <fieldAction enabled="false" type="1">
+                                    <fieldAction enabled="false"
+                                    exp="W/&quot;d27d82a0317cd9a0b00469de9d0dc7df&quot;" type="0"/>
+                                    </fieldAction>
+                                    </fieldActionGroup>
+                                </_c>
+                                <_c meTy="String" name="Server" type="7"
+                                    value="cloudflare" version="1.2">
+                                    <fieldActionGroup>
+                                    <fieldAction enabled="false" type="1">
+                                    <fieldAction enabled="false"
+                                    exp="cloudflare" type="0"/>
+                                    </fieldAction>
+                                    </fieldActionGroup>
+                                </_c>
+                                <_c meTy="String" name="CF-RAY" type="7"
+                                    value="971c817cbb6647cf-LHR" version="1.2">
+                                    <fieldActionGroup>
+                                    <fieldAction enabled="false" type="1">
+                                    <fieldAction enabled="false"
+                                    exp="971c817cbb6647cf-LHR" type="0"/>
+                                    </fieldAction>
+                                    </fieldActionGroup>
+                                </_c>
+                                <_c meTy="String" name="alt-svc"
+                                    type="7"
+                                    value="h3=&quot;:443&quot;; ma=86400" version="1.2">
+                                    <fieldActionGroup>
+                                    <fieldAction enabled="false" type="1">
+                                    <fieldAction enabled="false"
+                                    exp="h3=&quot;:443&quot;; ma=86400" type="0"/>
+                                    </fieldAction>
+                                    </fieldActionGroup>
+                                </_c>
+                            </_c>
+                        </_c>
+                        <_c meTy="String" name="MessageType" type="7"
+                            value="http.text.message.type" version="1.2">
+                            <fieldActionGroup>
+                                <fieldAction enabled="false" type="1">
+                                    <fieldAction enabled="false"
+                                    exp="http.text.message.type" type="0"/>
+                                </fieldAction>
+                            </fieldActionGroup>
+                        </_c>
+                        <_c meTy="Date-Time" name="rcvdTimestamp"
+                            type="11" value="21:47:23.549 2025/08/19" version="1.2">
+                            <fieldActionGroup>
+                                <fieldAction enabled="false" type="1">
+                                    <fieldAction enabled="false"
+                                    exp="21:47:23.549 2025/08/19" type="0"/>
+                                </fieldAction>
+                            </fieldActionGroup>
+                        </_c>
+                    </headerMessage>
+                    <subconfig MessageType="http.text.message.type"
+                        URL="" _version="1.1" allowSubPath="false"
+                        consumerType="Participate" filterHeaders="false"
+                        filterMethod="false" filterResourcePath="false"
+                        formatter="HTTP_Message" transport="-1a6098e9:198c40e1756:-7e77:-2069928095:408339756"/>
+                    <bodyMessage assocdefid="Text" name="Text"
+                        sch="Text" type="12" version="1.2">
+                        <fieldActionGroup>
+                            <fieldAction type="1">
+                                <fieldAction anyOrder="false"
+                                    ignoreExtra="false"
+                                    ignoreNonPresent="false" type="100"/>
+                            </fieldAction>
+                        </fieldActionGroup>
+                        <_c coreTypeInt="7" coreTypeName="String"
+                            name="text"
+                            nodeFormatter="JSON.nodeformatter"
+                            sch="Text" type="12" version="1.2">
+                            <fieldExpander
+                                fieldExpanderID="JSON.fieldexpander"
+                                fieldSchema="-1a6098e9:198c40e1756:-7e77:992674227:-1551637993" fieldSchemaRoot="GET /v1/latest_200[Object]">
+                                <property name="Format" value="0"/>
+                            </fieldExpander>
+                            <contentTree>{"amount":1.0,"base":"EUR","date":"2025-08-19","rates":{"AUD":1.7994,"BGN":1.9558,"BRL":6.3563,"CAD":1.6133,"CHF":0.9409,"CNY":8.3866,"CZK":24.457,"DKK":7.4646,"GBP":0.864,"HKD":9.1137,"HUF":393.7,"IDR":18990,"ILS":3.9493,"INR":101.74,"ISK":143.4,"JPY":172.67,"KRW":1622.4,"MXN":21.96,"MYR":4.9339,"NOK":11.928,"NZD":1.9713,"PHP":66.76,"PLN":4.2448,"RON":5.0579,"SEK":11.158,"SGD":1.4989,"THB":37.972,"TRY":47.732,"USD":1.1682,"ZAR":20.579}}<defaultActions>
+                                    <defaultMessageActions>
+                                    <fieldActionGroup>
+                                    <fieldAction type="1">
+                                    <fieldAction
+                                    anyOrder="false"
+                                    ignoreExtra="false"
+                                    ignoreNonPresent="false" type="100"/>
+                                    </fieldAction>
+                                    <fieldAction type="1">
+                                    <fieldAction type="5"/>
+                                    </fieldAction>
+                                    <fieldAction type="1">
+                                    <fieldAction type="6"
+                                    typeActionAllType="true" typeActionMetaType="false"/>
+                                    </fieldAction>
+                                    </fieldActionGroup>
+                                    </defaultMessageActions>
+                                    <defaultScalarActions>
+                                    <fieldActionGroup>
+                                    <fieldAction type="1">
+                                    <fieldAction type="0"/>
+                                    </fieldAction>
+                                    <fieldAction type="1">
+                                    <fieldAction type="5"/>
+                                    </fieldAction>
+                                    <fieldAction type="1">
+                                    <fieldAction type="6"
+                                    typeActionAllType="true" typeActionMetaType="false"/>
+                                    </fieldAction>
+                                    </fieldActionGroup>
+                                    </defaultScalarActions>
+                                </defaultActions>
+                                <updates>
+                                    <updateField path="/text/Object">
+                                    <_c assocdefid="GET /v1/latest_200[Object]"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/amount">
+                                    <_c value="1.0"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/base">
+                                    <_c value="EUR"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/date">
+                                    <_c value="2025-08-19"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates">
+                                    <_c type="12"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/AUD">
+                                    <_c value="1.7994"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/BGN">
+                                    <_c value="1.9558"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/BRL">
+                                    <_c value="6.3563"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/CAD">
+                                    <_c value="1.6133"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/CHF">
+                                    <_c value="0.9409"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/CNY">
+                                    <_c value="8.3866"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/CZK">
+                                    <_c value="24.457"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/DKK">
+                                    <_c value="7.4646"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/GBP">
+                                    <_c value="0.864"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/HKD">
+                                    <_c value="9.1137"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/HUF">
+                                    <_c value="393.7"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/IDR">
+                                    <_c value="18990"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/ILS">
+                                    <_c value="3.9493"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/INR">
+                                    <_c value="101.74"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/ISK">
+                                    <_c value="143.4"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/JPY">
+                                    <_c value="172.67"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/KRW">
+                                    <_c value="1622.4"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/MXN">
+                                    <_c value="21.96"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/MYR">
+                                    <_c value="4.9339"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/NOK">
+                                    <_c value="11.928"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/NZD">
+                                    <_c value="1.9713"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/PHP">
+                                    <_c value="66.76"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/PLN">
+                                    <_c value="4.2448"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/RON">
+                                    <_c value="5.0579"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/SEK">
+                                    <_c value="11.158"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/SGD">
+                                    <_c value="1.4989"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/THB">
+                                    <_c value="37.972"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/TRY">
+                                    <_c value="47.732"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/USD">
+                                    <_c value="1.1682"/>
+                                    </updateField>
+                                    <updateField path="/text/Object/rates/ZAR">
+                                    <_c value="20.579"/>
+                                    </updateField>
+                                </updates>
+                            </contentTree>
+                            <fieldActionGroup>
+                                <fieldAction type="1">
+                                    <fieldAction type="7"/>
+                                </fieldAction>
+                            </fieldActionGroup>
+                        </_c>
+                    </bodyMessage>
+                </resourceConfig>
+            </editableResource>
+        </testTree>
+        <tagDataStore inputMode="NONE" outputMode="NONE"/>
+        <testprops messageClearance="false"/>
+    </resourceConfig>
+</editableResource>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<editableResource createdTimestamp="1755636263964"
+    createdUser="STUART.WALKER"
+    id="-1a6098e9:198c40e1756:-7e77:-1314076445:-807255066"
+    type="operation_resource" updatedTimestamp="1755636263964"
+    updatedUser="STUART.WALKER" version="1.0">
+    <syncdetails compare="GET /v1/{date}" lastSynced="1755636263964" sourceid="-1a6098e9:198c40e1756:-7e77">
+        <sourcepath path="paths"/>
+        <sourcepath path="/v1/{date}"/>
+        <sourcepath path="get"/>
+    </syncdetails>
+    <documentation>
+        <description value="Historical rates for a specific date (YYYY-MM-DD)"/>
+    </documentation>
+    <loggingConfiguration debug="false" resultWriterLoggingLevel="FULL" writeStubEventsToDB="false"/>
+    <resourceConfig avgTime="0" color="167,250,230"
+        dependencies="-1a6098e9:198c40e1756:-7e77:-2069928095:408339756,-1a6098e9:198c40e1756:-7e77:992674227:-332410441"
+        invokeDynamicFormatterID="http.text.message.type"
+        invokeEndFormatterID="HTTP_Message"
+        invokeEndTransportID="-1a6098e9:198c40e1756:-7e77:-2069928095:408339756"
+        invokeFormatterID="HTTP_Message"
+        invokeTransportID="-1a6098e9:198c40e1756:-7e77:-2069928095:408339756"
+        maxTime="0"
+        mepEndSchemaID="-1a6098e9:198c40e1756:-7e77:992674227:-1551637993"
+        mepEndSchemaNodeFormatter="JSON.nodeformatter"
+        mepEndSchemaroot="GET /v1/{date}_200[Object]" mepEndUsed="true"
+        mepStartSchemaID="-1a6098e9:198c40e1756:-7e77:992674227:-332410441"
+        mepStartSchemaNodeFormatter="rest_nodeformatter"
+        mepStartSchemaroot="GET /v1/{date}" mepType="IN_OUT" minTime="0"
+        stubDynamicFormatterID="http.text.message.type"
+        stubFormatterID="HTTP_Message" stubTransportID="-1a6098e9:198c40e1756:-7e77:-2069928095:408339756">
+        <invokeHeaderNode meTy="Message" type="12" version="1.2">
+            <fieldActionGroup>
+                <fieldAction enabled="false" type="1">
+                    <fieldAction anyOrder="false" enabled="false"
+                        ignoreExtra="false" ignoreNonPresent="false" type="100"/>
+                </fieldAction>
+            </fieldActionGroup>
+            <_c meTy="String" name="MessageType" type="7"
+                value="http.text.message.type" version="1.2">
+                <fieldActionGroup>
+                    <fieldAction type="0">
+                        <fieldAction exp="http.text.message.type" type="0"/>
+                    </fieldAction>
+                </fieldActionGroup>
+            </_c>
+            <_c meTy="String" name="Method" type="7" value="GET" version="1.2">
+                <fieldActionGroup>
+                    <fieldAction type="0">
+                        <fieldAction exp="GET" type="0"/>
+                    </fieldAction>
+                </fieldActionGroup>
+            </_c>
+            <_c meTy="String" name="URL" type="7" value="" version="1.2">
+                <fieldActionGroup>
+                    <fieldAction type="0">
+                        <fieldAction type="0"/>
+                    </fieldAction>
+                </fieldActionGroup>
+            </_c>
+            <_c meTy="Message" name="httpDetails" type="12" version="1.2">
+                <fieldActionGroup>
+                    <fieldAction enabled="false" type="1">
+                        <fieldAction anyOrder="false" enabled="false"
+                            ignoreExtra="false" ignoreNonPresent="false" type="100"/>
+                    </fieldAction>
+                </fieldActionGroup>
+                <_c meTy="String" name="Version" type="7" value="" version="1.2">
+                    <fieldActionGroup>
+                        <fieldAction type="0">
+                            <fieldAction type="0"/>
+                        </fieldAction>
+                    </fieldActionGroup>
+                </_c>
+                <_c meTy="Message" name="httpHeaders" type="12" version="1.2">
+                    <fieldActionGroup>
+                        <fieldAction enabled="false" type="1">
+                            <fieldAction anyOrder="false"
+                                enabled="false" ignoreExtra="false"
+                                ignoreNonPresent="false" type="100"/>
+                        </fieldAction>
+                    </fieldActionGroup>
+                </_c>
+                <_c meTy="Boolean" name="followRedirects" type="8"
+                    value="true" version="1.2">
+                    <fieldActionGroup>
+                        <fieldAction type="0">
+                            <fieldAction exp="true" type="0"/>
+                        </fieldAction>
+                    </fieldActionGroup>
+                </_c>
+            </_c>
+        </invokeHeaderNode>
+        <stubHeaderConfig>
+            <_c MessageType="http.text.message.type" Method="GET"
+                URL="/v1/{date}" consumerType="Participate"
+                filterHeaders="false" filterMethod="true"
+                filterResourcePath="true" template="true"/>
+        </stubHeaderConfig>
+    </resourceConfig>
+</editableResource>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<editableResource createdTimestamp="1755636264030"
+    createdUser="STUART.WALKER"
+    id="-1a6098e9:198c40e1756:-7e77:-2069928095:408339756"
+    type="infrastructure_component_resource"
+    updatedTimestamp="1755636264030" updatedUser="STUART.WALKER" version="1.1">
+    <syncdetails compare="LOGICALHTTPSapi.frankfurter.dev"
+        lastSynced="1755636264030" sourceid="-1a6098e9:198c40e1756:-7e77">
+        <sourcepath path="HTTPS"/>
+    </syncdetails>
+    <loggingConfiguration debug="false" resultWriterLoggingLevel="FULL" writeStubEventsToDB="false"/>
+    <resourceConfig infrastructureType="http_transport">
+        <recordingSettings colour="85,150,230"/>
+    </resourceConfig>
+</editableResource>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<editableResource createdTimestamp="1755636270368"
+    createdUser="STUART.WALKER" id="-1a6098e9:198c40e1756:-7e05"
+    selfDescribing="api.frankfurter.dev (104.21.26.111)"
+    type="host_machine_resource" updatedTimestamp="1755636270368"
+    updatedUser="STUART.WALKER" version="1.0">
+    <loggingConfiguration debug="false" resultWriterLoggingLevel="FULL" writeStubEventsToDB="false"/>
+    <resourceConfig host_address="104.21.26.111" user_host_name="api.frankfurter.dev">
+        <roles>
+            <identity name="ssh" port="22"/>
+        </roles>
+    </resourceConfig>
+</editableResource>

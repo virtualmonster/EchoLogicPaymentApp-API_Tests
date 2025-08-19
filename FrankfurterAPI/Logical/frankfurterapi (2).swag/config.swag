@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<editableResource createdTimestamp="1755636263528"
+    createdUser="STUART.WALKER" id="-1a6098e9:198c40e1756:-7e77"
+    selfDescribing="frankfurterapi"
+    syncSourceDetails="-1a6098e9:198c40e1756:-7f67"
+    type="swagger_definition" updatedTimestamp="1755636263536"
+    updatedUser="STUART.WALKER" version="1.0">
+    <loggingConfiguration debug="false" resultWriterLoggingLevel="FULL" writeStubEventsToDB="false"/>
+    <resourceConfig locationtype="101">
+        <location>C:\Users\stuart.walker\Downloads\frankfurterapi.swagger</location>
+    </resourceConfig>
+</editableResource>

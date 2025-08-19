@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<editableResource createdTimestamp="1755635914861"
+    createdUser="STUART.WALKER" id="-1a6098e9:198c40e1756:-7f67"
+    type="environment_resource" updatedTimestamp="1755636263927"
+    updatedUser="STUART.WALKER" version="1.0">
+    <loggingConfiguration debug="false" resultWriterLoggingLevel="FULL" writeStubEventsToDB="false"/>
+    <resourceConfig isOverridingSecretsNamespace="false" overridingSecretsNamespace="">
+        <evbindings>
+            <evbinding
+                evLogicalItemId="-1a6098e9:198c40e1756:-7e77:-2069928095:408339756" evPhysicalItemId="-1a6098e9:198c40e1756:-7e77:-1232230833:1544155186"/>
+        </evbindings>
+    </resourceConfig>
+</editableResource>

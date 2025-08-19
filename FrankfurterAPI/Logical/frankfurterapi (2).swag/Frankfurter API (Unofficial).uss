@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<editableResource createdTimestamp="1755636264016"
+    createdUser="STUART.WALKER"
+    id="-1a6098e9:198c40e1756:-7e77:992674227:-332410441"
+    selfDescribing="Frankfurter API (Unofficial)"
+    type="parameterized_url_schema" updatedTimestamp="1755636264016"
+    updatedUser="STUART.WALKER" version="1.0">
+    <syncdetails compare="1755636263923" lastSynced="1755636264016" sourceid="-1a6098e9:198c40e1756:-7e77"/>
+    <documentation>
+        <description value="C:\Users\stuart.walker\Downloads\frankfurterapi.swagger&#xa;&#xa;"/>
+    </documentation>
+    <loggingConfiguration debug="false" resultWriterLoggingLevel="FULL" writeStubEventsToDB="false"/>
+    <resourceConfig schemaSourceTemplateName="URL">
+        <schemaSourceConfig name="Frankfurter API (Unofficial)">
+            <url templateName="GET /v1/latest">
+                <path isExpandable="false" isParameterized="false"
+                    isParticipateToExpension="true" literal="/"
+                    parameterName="" type="7"/>
+                <path isExpandable="false" isParameterized="false"
+                    isParticipateToExpension="true" literal="v1"
+                    parameterName="" type="7"/>
+                <path isExpandable="false" isParameterized="false"
+                    isParticipateToExpension="true" literal="/"
+                    parameterName="" type="7"/>
+                <path isExpandable="false" isParameterized="false"
+                    isParticipateToExpension="true" literal="latest"
+                    parameterName="" type="7"/>
+                <query isNameValuePair="true" isParameterized="true"
+                    isRequired="false" literalValue=""
+                    parameterName="base" queryName="base" type="7"/>
+                <query isNameValuePair="true" isParameterized="true"
+                    isRequired="false" literalValue=""
+                    parameterName="symbols" queryName="symbols" type="7"/>
+            </url>
+            <url templateName="GET /v1/{date}">
+                <path isExpandable="false" isParameterized="false"
+                    isParticipateToExpension="true" literal="/"
+                    parameterName="" type="7"/>
+                <path isExpandable="false" isParameterized="false"
+                    isParticipateToExpension="true" literal="v1"
+                    parameterName="" type="7"/>
+                <path isExpandable="false" isParameterized="false"
+                    isParticipateToExpension="true" literal="/"
+                    parameterName="" type="7"/>
+                <path isExpandable="true" isParameterized="true"
+                    isParticipateToExpension="true" literal=""
+                    parameterName="date" type="7"/>
+                <query isNameValuePair="true" isParameterized="true"
+                    isRequired="false" literalValue=""
+                    parameterName="base" queryName="base" type="7"/>
+                <query isNameValuePair="true" isParameterized="true"
+                    isRequired="false" literalValue=""
+                    parameterName="symbols" queryName="symbols" type="7"/>
+            </url>
+            <url templateName="GET /v1/{start}..{end}">
+                <path isExpandable="false" isParameterized="false"
+                    isParticipateToExpension="true" literal="/"
+                    parameterName="" type="7"/>
+                <path isExpandable="false" isParameterized="false"
+                    isParticipateToExpension="true" literal="v1"
+                    parameterName="" type="7"/>
+                <path isExpandable="false" isParameterized="false"
+                    isParticipateToExpension="true" literal="/"
+                    parameterName="" type="7"/>
+                <path isExpandable="false" isParameterized="false"
+                    isParticipateToExpension="true"
+                    literal="{start}..{end}" parameterName="" type="7"/>
+                <query isNameValuePair="true" isParameterized="true"
+                    isRequired="false" literalValue=""
+                    parameterName="base" queryName="base" type="7"/>
+                <query isNameValuePair="true" isParameterized="true"
+                    isRequired="false" literalValue=""
+                    parameterName="symbols" queryName="symbols" type="7"/>
+            </url>
+            <url templateName="GET /v1/{start}..">
+                <path isExpandable="false" isParameterized="false"
+                    isParticipateToExpension="true" literal="/"
+                    parameterName="" type="7"/>
+                <path isExpandable="false" isParameterized="false"
+                    isParticipateToExpension="true" literal="v1"
+                    parameterName="" type="7"/>
+                <path isExpandable="false" isParameterized="false"
+                    isParticipateToExpension="true" literal="/"
+                    parameterName="" type="7"/>
+                <path isExpandable="false" isParameterized="false"
+                    isParticipateToExpension="true" literal="{start}.."
+                    parameterName="" type="7"/>
+                <query isNameValuePair="true" isParameterized="true"
+                    isRequired="false" literalValue=""
+                    parameterName="base" queryName="base" type="7"/>
+                <query isNameValuePair="true" isParameterized="true"
+                    isRequired="false" literalValue=""
+                    parameterName="symbols" queryName="symbols" type="7"/>
+            </url>
+            <url templateName="GET /v1/currencies">
+                <path isExpandable="false" isParameterized="false"
+                    isParticipateToExpension="true" literal="/"
+                    parameterName="" type="7"/>
+                <path isExpandable="false" isParameterized="false"
+                    isParticipateToExpension="true" literal="v1"
+                    parameterName="" type="7"/>
+                <path isExpandable="false" isParameterized="false"
+                    isParticipateToExpension="true" literal="/"
+                    parameterName="" type="7"/>
+                <path isExpandable="false" isParameterized="false"
+                    isParticipateToExpension="true" literal="currencies"
+                    parameterName="" type="7"/>
+            </url>
+        </schemaSourceConfig>
+    </resourceConfig>
+</editableResource>

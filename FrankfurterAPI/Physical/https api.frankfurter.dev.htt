@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<editableResource createdTimestamp="1755636263932"
+    createdUser="STUART.WALKER"
+    id="-1a6098e9:198c40e1756:-7e77:-1232230833:1544155186"
+    selfDescribing="https api.frankfurter.dev" type="http_transport"
+    updatedTimestamp="1755636263932" updatedUser="STUART.WALKER" version="1.0">
+    <syncdetails compare="PHYSICALHTTPSapi.frankfurter.dev"
+        lastSynced="1755636263932" sourceid="-1a6098e9:198c40e1756:-7e77">
+        <sourcepath path="HTTPS"/>
+        <sourcepath path="api.frankfurter.dev"/>
+    </syncdetails>
+    <loggingConfiguration debug="false" resultWriterLoggingLevel="FULL" writeStubEventsToDB="false"/>
+    <resourceConfig transportName="" transportTemplateName="HTTP">
+        <messageProperties
+            ReasonPhrase="No Stub available that matches the request"
+            clientConnectionsPerHost="100" credDomain="" credPassword=""
+            credPreemptive="false" credType="0" credUser=""
+            httpHost="api.frankfurter.dev" httpNtlmDomain=""
+            httpPort="443" httpProxyHost="" httpProxyPassword=""
+            httpProxyPort="" httpProxyUsername="" httpResourceRoot=""
+            httpServerSocketBindAddressOverride=""
+            httpServerSocketPortOverride="" httpSocketTimeout=""
+            httpTimeoutResponseCode="503" httpVirtualHost=""
+            proxyType="http.proxy.default" useSsl="true" version="4">
+            <kerberos Anon="false" CStyle="Username / Password"
+                Conf="false" Custom="true" Enabled="false" Integ="false"
+                MutAuth="false" RepDet="false" SSO="false" SeqCheck="false"/>
+            <oauth authURL="" clientassertion="" clientid=""
+                clientsecret="" enabled="false"
+                redirect_url="http://localhost:8080/callback"
+                refreshtoken="" scopes="" tokenendpoint=""/>
+        </messageProperties>
+    </resourceConfig>
+</editableResource>
